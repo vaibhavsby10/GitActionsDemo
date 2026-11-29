@@ -12,4 +12,4 @@ jobs:
       - name: Checkout Repository
         run: echo "hello world!"
       - name: Print success message
-        run: echo "GitHub Actions CI/CD is working!" 
+        run: echo "GitHub Actions CI/CD is working!"
